@@ -1,0 +1,6 @@
+{
+  "name": "Community Hero",
+  "description": "A modern, high-trust civic reporting and community action platform designed to connect residents with local government to solve structural issues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
